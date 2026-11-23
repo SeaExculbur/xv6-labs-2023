@@ -122,6 +122,11 @@ allocproc(void)
   return 0;
 
 found:
+  p->in_handler = 0;
+  p->interval = 0;
+  p->handler = 0;
+  p->ticks = 0;
+  
   p->pid = allocpid();
   p->state = USED;
 
