@@ -21,7 +21,7 @@
 | Lab 1: Xv6 and Unix utilities | `util` | ✅ 完成 | 2026-09-06 | sleep / pingpong / primes / find / xargs | — |
 | Lab 2: System calls | `syscall` | ✅ 完成 | 2026-11-05 | trace / sysinfo | 40/40 |
 | Lab 3: Page tables | `pgtbl` | ✅ 完成 | 2026-11-14 | ugetpid / vmprint / pgaccess | 46/46 |
-| Lab 4: Traps | `traps` | 🚧 进行中 | — | RISC-V assembly / backtrace / alarm | — |
+| Lab 4: Traps | `traps` | ✅ 完成 | 2026-11-23 | RISC-V assembly / backtrace / alarm | 95/95 |
 
 每个 lab 在独立分支上实现；`util` 是默认分支，只维护这份 README 和实验进度。
 
@@ -43,7 +43,7 @@ Makefile # 构建规则（UPROGS 登记新程序）
 ## 个人实验代码
 
 - Lab 1：`user/sleep.c`、`user/pingpong.c`、`user/primes.c`、`user/find.c`、`user/xargs.c`
-- Lab 2 / Lab 3：内核改动位于各自的 `syscall`、`pgtbl` 分支
+- Lab 2 / Lab 3 / Lab 4：内核改动位于各自的 `syscall`、`pgtbl`、`traps` 分支
 
 ## 使用方法
 
