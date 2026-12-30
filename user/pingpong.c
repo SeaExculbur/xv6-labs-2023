@@ -13,7 +13,7 @@ int main() {
         char rec[8];
         int n = read(p1[0], &rec, 8);
         rec[n] = 0;
-        printf("%d: recevied %s\n", getpid(), rec);
+        printf("%d: received %s\n", getpid(), rec);
         write(p2[1], data, 4);
         exit(0);
     }
@@ -24,7 +24,7 @@ int main() {
         wait(0);
         int n = read(p2[0], &rec, 8);
         rec[n] = 0;
-        printf("%d: recevied %s\n", getpid(), rec);
+        printf("%d: received %s\n", getpid(), rec);
         exit(0);
     }
 }
